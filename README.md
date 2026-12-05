@@ -61,6 +61,15 @@
 
 <br>
 
+<h2> Award </h2>
+
+<p>
+&nbsp;&nbsp;&nbsp;· Pre-SKALA AI HACKATHON 2026 도전상&nbsp;&nbsp;<code>2026.11</code><br>
+&nbsp;&nbsp;&nbsp;· 2026-2 S.M.A.R.T. 토너먼트 장려상&nbsp;&nbsp;<code>2026.12</code>
+</p>
+
+<br>
+
 <h2> Experience </h2>
 
 <p>
